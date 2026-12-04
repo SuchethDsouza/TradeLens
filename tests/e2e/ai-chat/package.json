@@ -1,0 +1,7 @@
+{
+  "name": "tradelens-ai-chat-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Browser test of the AI chat UI (Playwright + a fake API).",
+  "dependencies": { "playwright": "1.*" }
+}

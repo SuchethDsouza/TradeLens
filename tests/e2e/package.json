@@ -1,0 +1,7 @@
+{
+  "name": "tradelens-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Browser end-to-end journey (Puppeteer + bundled headless Chromium).",
+  "dependencies": { "@sparticuz/chromium": "131", "puppeteer-core": "23" }
+}

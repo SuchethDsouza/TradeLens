@@ -1,0 +1,32 @@
+/* Chart zoom controls + "Ask AI" panel on the analysis chart. Namespaced .chart-ctl / .cai-* */
+.chart-box .chart-ctl{position:absolute;top:8px;right:76px;z-index:7;display:flex;gap:4px;padding:3px;border-radius:12px;background:color-mix(in srgb,var(--card) 82%,transparent);border:1px solid var(--border);backdrop-filter:blur(6px)}
+.chart-ctl button{all:unset;box-sizing:border-box;width:30px;height:30px;display:inline-grid;place-items:center;border-radius:9px;cursor:pointer;color:var(--text);transition:background .12s,color .12s,transform .1s}
+.chart-ctl button:hover{background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--accent)}
+.chart-ctl button:active{transform:scale(.92)}
+.chart-ctl button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.chart-ctl button.ai{color:var(--accent)}
+@media (max-width:820px){.chart-box .chart-ctl{top:6px;right:62px}.chart-ctl button{width:36px;height:36px}}
+
+.cai{--cb-bg:var(--card);--cb-surface:var(--elevated,var(--card));--cb-surface2:color-mix(in srgb,var(--text) 8%,transparent);--cb-border:var(--border);--cb-text:var(--text);--cb-muted:var(--muted);--cb-hover:color-mix(in srgb,var(--text) 8%,transparent);--cb-a1:var(--accent);--cb-a2:var(--accent);
+  margin-top:12px;border:1px solid var(--border);border-radius:14px;background:color-mix(in srgb,var(--accent) 5%,var(--card));overflow:hidden;display:flex;flex-direction:column}
+.cai-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border-bottom:1px solid var(--border)}
+.cai-title{display:flex;align-items:center;gap:8px;min-width:0}.cai-title small{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cai-ic{color:var(--accent);display:inline-grid}
+.cai-acts{display:flex;gap:4px;flex:none}
+.cai-x{all:unset;cursor:pointer;padding:5px 10px;border-radius:8px;font-size:12.5px;color:var(--muted)}.cai-x:hover{background:var(--cb-hover);color:var(--text)}.cai-x:focus-visible{outline:2px solid var(--accent)}
+.cai-log{max-height:min(340px,48vh);min-height:90px;overflow-y:auto;overscroll-behavior:contain;padding:12px;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.cai-hint{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.cai-msg{max-width:92%;padding:9px 13px;border-radius:14px;line-height:1.55;font-size:14px;overflow-wrap:anywhere}
+.cai-msg.me{align-self:flex-end;background:var(--accent);color:#fff;border-bottom-right-radius:4px;white-space:pre-wrap}
+.cai-msg.ai{align-self:flex-start;background:var(--elevated,var(--card));border:1px solid var(--border);border-bottom-left-radius:4px}
+.cai-msg.err{border-color:var(--neg);color:var(--neg)}
+.cai-typing{display:inline-flex;gap:5px;align-items:center;height:18px}.cai-typing i{width:6px;height:6px;border-radius:50%;background:var(--accent);opacity:.4;animation:cai-b 1.2s infinite ease-in-out}.cai-typing i:nth-child(2){animation-delay:.15s}.cai-typing i:nth-child(3){animation-delay:.3s}
+@keyframes cai-b{0%,80%,100%{transform:translateY(0);opacity:.35}40%{transform:translateY(-4px);opacity:1}}
+.cai-sugg{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 10px}.cai-sugg[hidden]{display:none}
+.cai-chip{all:unset;cursor:pointer;font-size:12.5px;padding:6px 11px;border-radius:99px;border:1px solid var(--border);background:var(--card);color:var(--text)}.cai-chip:hover{border-color:var(--accent);color:var(--accent)}.cai-chip:focus-visible{outline:2px solid var(--accent)}
+.cai-form{display:flex;align-items:flex-end;gap:8px;padding:0 12px}
+.cai-form textarea{flex:1;min-width:0;resize:none;min-height:42px;max-height:120px;padding:10px 12px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);font:inherit;font-size:16px;line-height:1.4}
+.cai-form textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 22%,transparent)}
+.cai-send{all:unset;flex:none;width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:var(--accent);color:#fff;cursor:pointer}.cai-send[disabled]{opacity:.45;cursor:not-allowed}.cai-send:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.cai-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:8px 12px 10px;font-size:11.5px;color:var(--muted)}.cai-img{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.cai .md table{font-size:12.5px}
