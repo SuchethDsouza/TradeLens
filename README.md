@@ -1,4 +1,7 @@
 # TradeLens
+------------------------------------------------------------
+Available at primary URL https://tradelens-yslv.onrender.com
+------------------------------------------------------------
 
 **Paper trading · trading journal · market analysis · company research — with virtual money only.**
 
